@@ -12,6 +12,8 @@ Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. R
 | `bbr.sh` | Turn on BBR congestion control on Ubuntu or Debian with one short script. | [guide](https://phantomvps.com/blog/enable-bbr-one-command?ref=github) |
 | `uptime-kuma.sh` | Run Uptime Kuma monitoring in Docker, private by default, with one short script. | [guide](https://phantomvps.com/blog/uptime-kuma-one-command-install?ref=github) |
 | `caddy-site.sh` | Serve a static site with automatic HTTPS using Caddy from its official repository. | [guide](https://phantomvps.com/blog/caddy-https-one-command?ref=github) |
+| `harden.sh` | First-login hardening for Ubuntu or Debian: a sudo user, SSH keys only and a firewall, with checks that stop it locking you out. | [guide](https://phantomvps.com/blog/harden-a-new-vps-one-command?ref=github) |
+| `vps-check.sh` | A read-only report of what your new server really has: CPU, memory, disks, network, open ports, SSH, firewall and updates. | [guide](https://phantomvps.com/blog/check-a-new-vps-one-command?ref=github) |
 
 WireGuard: https://github.com/phantomvps/wireguard-install
 
