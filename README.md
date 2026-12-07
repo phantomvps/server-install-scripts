@@ -14,6 +14,12 @@ Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. R
 | `caddy-site.sh` | Serve a static site with automatic HTTPS using Caddy from its official repository. | [guide](https://phantomvps.com/blog/caddy-https-one-command?ref=github) |
 | `harden.sh` | First-login hardening for Ubuntu or Debian: a sudo user, SSH keys only and a firewall, with checks that stop it locking you out. | [guide](https://phantomvps.com/blog/harden-a-new-vps-one-command?ref=github) |
 | `vps-check.sh` | A read-only report of what your new server really has: CPU, memory, disks, network, open ports, SSH, firewall and updates. | [guide](https://phantomvps.com/blog/check-a-new-vps-one-command?ref=github) |
+| `xray-reality.sh` | Install an Xray VLESS + REALITY server on Ubuntu or Debian with the official installer and get a ready client link, with one readable script. | [guide](https://phantomvps.com/blog/xray-reality-one-command-install?ref=github) |
+| `shadowsocks.sh` | Install a Shadowsocks 2022 server (shadowsocks-rust) on Ubuntu or Debian with a checked download and get an ss:// link, with one readable script. | [guide](https://phantomvps.com/blog/shadowsocks-one-command-install?ref=github) |
+| `unbound.sh` | Run your own validating DNS resolver with Unbound on Ubuntu or Debian, for the server itself or for your VPN clients, with one readable script. | [guide](https://phantomvps.com/blog/unbound-dns-one-command-install?ref=github) |
+| `monero-node.sh` | Run your own Monero node (monerod) on Ubuntu or Debian as a hardened systemd service, with the download checked by GPG signature and SHA-256. | [guide](https://phantomvps.com/blog/monero-node-one-command-install?ref=github) |
+| `restic-backup.sh` | Set up daily encrypted restic backups from Ubuntu or Debian to an SFTP server or S3-compatible storage, with a systemd timer, in one readable script. | [guide](https://phantomvps.com/blog/restic-backup-one-command?ref=github) |
+| `vaultwarden.sh` | Host your own password vault for the Bitwarden apps: Vaultwarden behind Caddy with automatic HTTPS, in Docker, with one readable script. | [guide](https://phantomvps.com/blog/vaultwarden-one-command-install?ref=github) |
 
 WireGuard: https://github.com/phantomvps/wireguard-install
 
