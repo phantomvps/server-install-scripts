@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Monero node (monerod) as a systemd service on a fresh Ubuntu 22.04/24.04 or Debian 12/13 server (amd64 or arm64).
 # Guide: https://phantomvps.com/blog/monero-node-one-command-install
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 #
 # Usage:
 #   sudo bash monero-node.sh            install a pruned node and start syncing
