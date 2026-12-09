@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Shadowsocks server (shadowsocks-rust, Shadowsocks 2022) for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server.
 # Guide: https://phantomvps.com/blog/shadowsocks-one-command-install
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 #
 # Usage:
 #   sudo bash shadowsocks.sh            install and print the ss:// link for your client
@@ -43,8 +43,9 @@ check_system() {
     *) die "supported: Ubuntu 22.04/24.04 and Debian 12/13 (this is ${PRETTY_NAME:-unknown})" ;;
   esac
   case "$(dpkg --print-architecture)" in
-    amd64) TRIPLE=x86_64-unknown-linux-gnu ;;
-    arm64) TRIPLE=aarch64-unknown-linux-gnu ;;
+    # static (musl) builds: the glibc builds need a newer glibc than Debian 12 and Ubuntu 22.04 have
+    amd64) TRIPLE=x86_64-unknown-linux-musl ;;
+    arm64) TRIPLE=aarch64-unknown-linux-musl ;;
     *) die "supported CPU types: amd64 and arm64" ;;
   esac
   [ -d /run/systemd/system ] || die "systemd is required"
@@ -80,6 +81,7 @@ fetch_release() {
   curl -fsSL -o "$tmp/$file.sha256" "$REPO/releases/download/$ver/$file.sha256" || { rm -rf "$tmp"; die "checksum download failed"; }
   (cd "$tmp" && sha256sum -c --strict "$file.sha256") || { rm -rf "$tmp"; die "SHA-256 check FAILED; nothing installed"; }
   tar -xJf "$tmp/$file" -C "$tmp" ssserver || { rm -rf "$tmp"; die "could not unpack ssserver"; }
+  "$tmp/ssserver" --version >/dev/null 2>&1 || { rm -rf "$tmp"; die "the downloaded ssserver does not run on this system; nothing installed"; }
   install -m 755 -o root -g root "$tmp/ssserver" "$BIN.new"
   mv "$BIN.new" "$BIN"
   rm -rf "$tmp"
