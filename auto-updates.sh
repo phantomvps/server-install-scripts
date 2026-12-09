@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Turn on automatic security updates (unattended-upgrades).
 # Ubuntu 22.04/24.04, Debian 12/13. Guide: https://phantomvps.com/blog/auto-security-updates-one-command
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 # It does not reboot the server. No telemetry.
 set -euo pipefail
 die() { echo "Error: $*" >&2; exit 1; }
