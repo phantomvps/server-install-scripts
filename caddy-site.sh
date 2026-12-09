@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Serve a static website with automatic HTTPS using Caddy (official repository).
 # Ubuntu 22.04/24.04, Debian 12/13. Guide: https://phantomvps.com/blog/caddy-https-one-command
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 # Setting: DOMAIN (required, its DNS must already point to this server). It replaces /etc/caddy/Caddyfile on a fresh install. No telemetry.
 set -euo pipefail
 die() { echo "Error: $*" >&2; exit 1; }
