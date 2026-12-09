@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Turn on TCP BBR congestion control.
 # Ubuntu 22.04/24.04, Debian 12/13. Guide: https://phantomvps.com/blog/enable-bbr-one-command
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 # It writes /etc/sysctl.d/99-bbr.conf only. Undo: delete that file and reboot. No telemetry.
 set -euo pipefail
 die() { echo "Error: $*" >&2; exit 1; }
