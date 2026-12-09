@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Run Uptime Kuma (uptime monitoring) in Docker, reachable only from the server itself.
 # Ubuntu 22.04/24.04, Debian 12/13. Guide: https://phantomvps.com/blog/uptime-kuma-one-command-install
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 # Needs Docker (see docker.sh). No telemetry from this script.
 set -euo pipefail
 die() { echo "Error: $*" >&2; exit 1; }
