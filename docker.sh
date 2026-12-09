@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Install Docker Engine + Compose plugin from Docker's own apt repository.
 # Ubuntu 22.04/24.04, Debian 12/13. Guide: https://phantomvps.com/blog/docker-one-command-install
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 # No telemetry. Network use: download.docker.com and your distribution's apt mirrors.
 set -euo pipefail
 die() { echo "Error: $*" >&2; exit 1; }
