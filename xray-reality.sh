@@ -2,7 +2,7 @@
 # Xray VLESS + REALITY server for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server (amd64 or arm64).
 # Guide: https://phantomvps.com/blog/xray-reality-one-command-install
 # Manual version of the same setup: https://phantomvps.com/blog/xray-vless-reality-on-a-vps
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 #
 # Usage:
 #   sudo REALITY_SNI=www.example.com bash xray-reality.sh        install and print the client link
@@ -26,6 +26,8 @@ set -euo pipefail
 umask 077
 
 CONF=/usr/local/etc/xray/config.json
+# Xray reads the format from the file extension, so the temporary file must end in .json
+NEWCONF=/usr/local/etc/xray/config.new.json
 CLIENT=/root/xray-reality-client.txt
 INSTALLER=https://github.com/XTLS/Xray-install/raw/main/install-release.sh
 PORT=${XRAY_PORT:-443}
@@ -106,8 +108,8 @@ install_xray() {
   sid=$(openssl rand -hex 8)
 
   say "Writing $CONF"
-  install -m 640 -o root -g xray /dev/null "$CONF.new"
-  cat >"$CONF.new" <<EOF
+  install -m 640 -o root -g xray /dev/null "$NEWCONF"
+  cat >"$NEWCONF" <<EOF
 {
   "log": { "loglevel": "warning" },
   "inbounds": [{
@@ -141,8 +143,9 @@ install_xray() {
   }
 }
 EOF
-  xray run -test -config "$CONF.new" >/dev/null || { rm -f "$CONF.new"; die "Xray rejected the new configuration; nothing changed"; }
-  mv "$CONF.new" "$CONF"
+  local out
+  out=$(xray run -test -config "$NEWCONF" 2>&1) || { echo "$out" | tail -3 >&2; rm -f "$NEWCONF"; die "Xray rejected the new configuration; it was not saved"; }
+  mv "$NEWCONF" "$CONF"
   systemctl enable --quiet xray
   systemctl restart xray
   sleep 2
