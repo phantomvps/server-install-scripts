@@ -3,7 +3,7 @@
 # or Debian 12/13 (amd64 or arm64).
 # Guide: https://phantomvps.com/blog/restic-backup-one-command
 # Manual version: https://phantomvps.com/blog/backups-on-a-vps-with-restic
-# Status: BETA. Read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Read it before you run it. Problems: support@phantomvps.com
 #
 # Usage:
 #   sudo RESTIC_REPOSITORY=sftp:user@backup.example.org:/srv/restic/myvps bash restic-backup.sh
