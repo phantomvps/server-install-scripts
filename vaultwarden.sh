@@ -3,7 +3,7 @@
 # for Ubuntu 22.04/24.04 or Debian 12/13 (amd64 or arm64).
 # Guide: https://phantomvps.com/blog/vaultwarden-one-command-install
 # Manual version: https://phantomvps.com/blog/vaultwarden-on-a-vps
-# Status: BETA. Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Use it on a fresh server and read it before you run it. Problems: support@phantomvps.com
 #
 # Usage:
 #   sudo DOMAIN=vault.example.org bash vaultwarden.sh   install (DNS of DOMAIN must point to this server)
