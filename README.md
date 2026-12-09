@@ -1,4 +1,4 @@
-# Server install scripts (beta)
+# Server install scripts
 
 Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. Read before you run. No telemetry.
 
@@ -23,4 +23,4 @@ Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. R
 
 WireGuard: https://github.com/phantomvps/wireguard-install
 
-These are new and still being tested. Report problems to support@phantomvps.com. Made by the PhantomVPS team; they work with any provider.
+On 9 December 2026 every script here except harden.sh and vps-check.sh was tested on fresh Ubuntu 24.04 and Debian 12 servers: install, a check that it really works, a second run and a reboot. harden.sh and vps-check.sh are still beta. Report problems to support@phantomvps.com. Made by the PhantomVPS team; they work with any provider.
