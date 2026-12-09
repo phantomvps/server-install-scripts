@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Protect SSH against password guessing with Fail2ban. Ubuntu 22.04/24.04, Debian 12/13.
 # Guide: https://phantomvps.com/blog/fail2ban-one-command-install
-# Status: BETA. Read it before you run it. Problems: support@phantomvps.com
+# Status: tested on fresh Ubuntu 24.04 and Debian 12 servers (9 December 2026). Read it before you run it. Problems: support@phantomvps.com
 # It does NOT change your SSH settings or passwords. It writes one file: /etc/fail2ban/jail.d/sshd-local.local
 # Settings (environment): MAXRETRY (5), BANTIME (1h), FINDTIME (10m). No telemetry.
 set -euo pipefail
