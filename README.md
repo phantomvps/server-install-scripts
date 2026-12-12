@@ -1,6 +1,18 @@
 # Server install scripts
 
-Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. Read before you run. No telemetry.
+Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. Read before you run. No telemetry. MIT license.
+
+## Quick start
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/phantomvps/server-install-scripts/main/docker.sh
+less docker.sh        # read it first
+sudo bash docker.sh
+```
+
+Every script in the table below works the same way. The guides on [phantomvps.com](https://phantomvps.com/blog?ref=github) explain each step.
+
+## Scripts
 
 | Script | What it does | Guide |
 |---|---|---|
@@ -21,6 +33,10 @@ Short, readable scripts for a fresh Ubuntu 22.04/24.04 or Debian 12/13 server. R
 | `restic-backup.sh` | Set up daily encrypted restic backups from Ubuntu or Debian to an SFTP server or S3-compatible storage, with a systemd timer, in one readable script. | [guide](https://phantomvps.com/blog/restic-backup-one-command?ref=github) |
 | `vaultwarden.sh` | Host your own password vault for the Bitwarden apps: Vaultwarden behind Caddy with automatic HTTPS, in Docker, with one readable script. | [guide](https://phantomvps.com/blog/vaultwarden-one-command-install?ref=github) |
 
-WireGuard: https://github.com/phantomvps/wireguard-install
+Separate repositories: [wireguard-install](https://github.com/phantomvps/wireguard-install), [xray-reality-install](https://github.com/phantomvps/xray-reality-install), [amneziawg-install](https://github.com/phantomvps/amneziawg-install).
+
+## Ready apps
+
+[`ready-apps/`](ready-apps) has the one-click app form of Xray REALITY, AmneziaWG, WireGuard, Docker and Fail2ban: install, verify, uninstall and status actions, rollback on failure and a machine-readable result line. See [ready apps](https://phantomvps.com/ready-apps?ref=github).
 
 On 9 December 2026 every script here except harden.sh and vps-check.sh was tested on fresh Ubuntu 24.04 and Debian 12 servers: install, a check that it really works, a second run and a reboot. harden.sh and vps-check.sh are still beta. Report problems to support@phantomvps.com. Made by the PhantomVPS team; they work with any provider.
