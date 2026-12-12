@@ -40,3 +40,8 @@ Separate repositories: [wireguard-install](https://github.com/phantomvps/wiregua
 [`ready-apps/`](ready-apps) has the one-click app form of Xray REALITY, AmneziaWG, WireGuard, Docker and Fail2ban: install, verify, uninstall and status actions, rollback on failure and a machine-readable result line. See [ready apps](https://phantomvps.com/ready-apps?ref=github).
 
 On 9 December 2026 every script here except harden.sh and vps-check.sh was tested on fresh Ubuntu 24.04 and Debian 12 servers: install, a check that it really works, a second run and a reboot. harden.sh and vps-check.sh are still beta. Report problems to support@phantomvps.com. Made by the PhantomVPS team; they work with any provider.
+
+## Docs and mirrors
+
+- Docs: [Ready apps docs](https://phantomvps.com/docs/ready-apps?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/server-install-scripts). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/server-install-scripts), synced daily. Please open issues and pull requests on GitHub.
