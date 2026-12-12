@@ -33,6 +33,6 @@ Actions: `preflight`, `install` (default), `verify`, `uninstall`, `status`. Sett
 
 ## Status
 
-Tested on fresh Ubuntu 24.04 and Debian 12 servers (11 December 2026): install, verify, a second run, a reboot, uninstall and a clean server afterwards. For Xray, WireGuard and AmneziaWG a real client was connected using only the details the script printed. AmneziaWG needs kernel headers that Debian 12 does not offer, so it refuses to install there. Use a fresh server.
+Tested on fresh Ubuntu 24.04 and Debian 12 servers (9 to 11 December 2026): install, verify, a second run, a reboot, uninstall and a clean server afterwards. For Xray, WireGuard and AmneziaWG a real client was connected using only the details the script printed. AmneziaWG needs kernel headers that Debian 12 does not offer, so it refuses to install there. Use a fresh server.
 
 More: [ready apps](https://phantomvps.com/ready-apps), [Xray guide](https://phantomvps.com/blog/xray-reality-one-command-install), [AmneziaWG guide](https://phantomvps.com/blog/setup-amneziawg-on-a-vps).
